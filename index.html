@@ -1,0 +1,1027 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tukan — Плиточные работы и сантехника в Москве и Подмосковье</title>
+  <meta name="description" content="Tukan — плиточные работы и сантехника в Москве и Подмосковье. Более 20 лет опыта, договор, гарантия 1 год, аккуратный результат и понятные условия." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --card-2: #1e232d;
+      --text: #f4f6f8;
+      --muted: #b7bec8;
+      --line: rgba(255,255,255,0.08);
+      --accent: #d8a14b;
+      --accent-dark: #ba8637;
+      --max: 1180px;
+      --radius: 20px;
+      --shadow: 0 14px 40px rgba(0,0,0,.28);
+    }* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(216,161,75,.14), transparent 30%),
+    linear-gradient(180deg, #0d1014 0%, #11151b 100%);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(var(--max), calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.section { padding: 84px 0; }
+.section-title {
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.1;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+.section-text {
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 0 34px;
+  font-size: 17px;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(14px);
+  background: rgba(10,12,16,.72);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #f2c173);
+  color: #121212;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+}
+
+.nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.nav a:hover { color: var(--text); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 22px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: .2s ease;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #151515;
+  box-shadow: 0 12px 24px rgba(216,161,75,.22);
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--line);
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,.04);
+}
+
+.hero {
+  padding: 72px 0 56px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.hero-card,
+.info-card,
+.service-card,
+.review-card,
+.gallery-card,
+.price-card,
+.form-card,
+.contact-card {
+  background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-card {
+  padding: 42px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::after {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  right: -120px;
+  top: -120px;
+  background: radial-gradient(circle, rgba(216,161,75,.18), transparent 70%);
+  pointer-events: none;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(216,161,75,.12);
+  color: #f7d8a7;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: .98;
+  margin: 0 0 18px;
+  letter-spacing: -0.04em;
+  max-width: 850px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: var(--muted);
+  margin: 0 0 28px;
+  max-width: 650px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.hero-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.point {
+  background: rgba(255,255,255,.03);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.point strong {
+  display: block;
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.point span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.info-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: space-between;
+}
+
+.info-stack { display: grid; gap: 14px; }
+
+.info-item {
+  background: rgba(255,255,255,.03);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.info-label {
+  color: #f7d8a7;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin-bottom: 8px;
+}
+
+.info-value {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.info-text {
+  color: var(--muted);
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+.about-grid,
+.services-grid,
+.reviews-grid,
+.contacts-grid,
+.bottom-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.about-grid {
+  grid-template-columns: 1fr 1fr;
+}
+
+.services-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.reviews-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.bottom-grid {
+  grid-template-columns: 1.1fr .9fr;
+  align-items: start;
+}
+
+.service-card,
+.review-card,
+.price-card,
+.form-card,
+.contact-card,
+.gallery-card {
+  padding: 26px;
+}
+
+.service-card h3,
+.review-card h3,
+.price-card h3,
+.form-card h3,
+.contact-card h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.service-card p,
+.review-card p,
+.price-card p,
+.contact-card p,
+.form-note,
+.about-note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.service-list,
+.about-list,
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+  display: grid;
+  gap: 12px;
+}
+
+.service-list li,
+.about-list li,
+.contact-list li {
+  padding-left: 18px;
+  position: relative;
+  color: var(--text);
+}
+
+.service-list li::before,
+.about-list li::before,
+.contact-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.about-box {
+  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+.about-box h3 {
+  margin: 0 0 10px;
+  font-size: 26px;
+}
+
+.about-box p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.gallery-wrap {
+  position: relative;
+  margin-top: 26px;
+}
+
+.gallery-track {
+  display: flex;
+  overflow: hidden;
+  border-radius: 18px;
+  min-height: 460px;
+  background: #0c0f14;
+  border: 1px solid var(--line);
+}
+
+.gallery-slide {
+  min-width: 100%;
+  position: relative;
+}
+
+.gallery-slide img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+}
+
+.gallery-caption {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  background: rgba(10,10,12,.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.gallery-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.gallery-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.gallery-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 18px;
+  transition: .2s ease;
+}
+
+.gallery-btn:hover { background: rgba(255,255,255,.08); }
+
+.gallery-dots {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.gallery-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.2);
+  border: 0;
+  cursor: pointer;
+  transition: .2s ease;
+  padding: 0;
+}
+
+.gallery-dot.active { background: var(--accent); }
+
+.review-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.review-name {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.stars {
+  color: #f7d8a7;
+  letter-spacing: .08em;
+  font-size: 14px;
+}
+
+.price-tag {
+  display: inline-flex;
+  min-height: 40px;
+  padding: 0 14px;
+  align-items: center;
+  border-radius: 999px;
+  background: rgba(216,161,75,.12);
+  color: #f7d8a7;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.price-card strong {
+  display: block;
+  font-size: 40px;
+  margin: 4px 0 12px;
+  letter-spacing: -.03em;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  background: rgba(255,255,255,.04);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 15px 16px;
+  font: inherit;
+  outline: none;
+  transition: border-color .2s ease, background .2s ease;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: rgba(216,161,75,.7);
+  background: rgba(255,255,255,.06);
+}
+
+.field textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact-list a {
+  color: #f7d8a7;
+}
+
+.contact-box {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 0 40px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.mobile-menu-btn {
+  display: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .hero-grid,
+  .about-grid,
+  .bottom-grid,
+  .services-grid,
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-points {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-track,
+  .gallery-slide img {
+    min-height: 340px;
+    height: 340px;
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar-inner {
+    min-height: 70px;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    top: 76px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    background: rgba(15,17,21,.98);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 12px;
+  }
+
+  .nav.open { display: flex; }
+
+  .nav a,
+  .nav .btn {
+    width: 100%;
+  }
+
+  .mobile-menu-btn {
+    display: inline-grid;
+    place-items: center;
+  }
+
+  .hero-card,
+  .info-card,
+  .service-card,
+  .review-card,
+  .price-card,
+  .form-card,
+  .contact-card,
+  .gallery-card,
+  .about-box {
+    padding: 22px;
+  }
+
+  .section {
+    padding: 68px 0;
+  }
+
+  .hero {
+    padding-top: 34px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="logo" aria-label="Tukan">
+        <span class="logo-mark">T</span>
+        <span>Tukan</span>
+      </a><nav class="nav" id="mainNav">
+    <a href="#about">О компании</a>
+    <a href="#services">Услуги</a>
+    <a href="#gallery">Работы</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contacts">Контакты</a>
+    <a class="btn btn-primary" href="tel:+70000000000">Позвонить</a>
+  </nav>
+
+  <button class="mobile-menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+</div>
+
+  </header>  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <div class="eyebrow">Плиточные работы и сантехника • Москва и Подмосковье</div>
+          <h1>Аккуратная укладка плитки и надёжная сантехника для квартир, домов и коммерческих объектов</h1>
+          <p>
+            Компания Tukan выполняет плиточные работы и сантехнические задачи любой разумной сложности.
+            Более 20 лет опыта, официальный договор, гарантия 1 год и понятный процесс без лишних обещаний.
+          </p><div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+70000000000">Позвонить</a>
+        <a class="btn btn-secondary" href="#form">Оставить заявку</a>
+      </div>
+
+      <div class="hero-points">
+        <div class="point">
+          <strong>20+ лет</strong>
+          <span>реального опыта в сфере</span>
+        </div>
+        <div class="point">
+          <strong>1 год</strong>
+          <span>гарантия на работы</span>
+        </div>
+        <div class="point">
+          <strong>Договор</strong>
+          <span>прозрачные условия и сроки</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="info-card">
+      <div class="info-stack">
+        <div class="info-item">
+          <div class="info-label">Формат работы</div>
+          <div class="info-value">B2B и частные объекты</div>
+          <div class="info-text">Подходим для квартир, домов, офисов, магазинов и других помещений.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Что делаем</div>
+          <div class="info-value">Плитка + сантехника</div>
+          <div class="info-text">От укладки плитки до сопутствующих сантехнических работ.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Что не делаем</div>
+          <div class="info-value">Без лишнего распыления</div>
+          <div class="info-text">Не берёмся за натяжные потолки, строительство домов и непрофильные задачи.</div>
+        </div>
+      </div>
+
+      <a class="btn btn-primary" href="#gallery">Посмотреть работы</a>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-box">
+      <h2 class="section-title">О компании Tukan</h2>
+      <p class="section-text">
+        Tukan — это практичный подход к отделке и инженерной части. Мы не пытаемся закрыть весь рынок подряд,
+        а делаем то, в чём действительно сильны: плиточные работы и сантехнику. Такой подход даёт стабильное качество,
+        предсказуемый результат и спокойную коммуникацию с заказчиком.
+      </p>
+      <p class="about-note">
+        Сайт можно использовать как презентационную точку для клиентов, партнёров, дизайнеров и прорабов.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h3>Почему нам доверяют</h3>
+      <ul class="about-list">
+        <li>Более 20 лет практического опыта</li>
+        <li>Работаем по договору</li>
+        <li>Даём гарантию 1 год</li>
+        <li>Понимаем важность сроков и аккуратности на объекте</li>
+        <li>Подходим для частных и коммерческих задач</li>
+        <li>Не берём лишние направления, держим фокус на профильных работах</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <h2 class="section-title">Услуги</h2>
+    <p class="section-text">
+      Ниже — базовый набор направлений. Формулировки легко заменить под реальные услуги, которые вы хотите оставить на сайте.
+    </p>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <h3>Плиточные работы</h3>
+        <p>Укладка плитки, керамогранита и других облицовочных материалов в жилых и коммерческих помещениях.</p>
+        <ul class="service-list">
+          <li>Стены и пол</li>
+          <li>Санузлы и ванные комнаты</li>
+          <li>Кухонные зоны и фартуки</li>
+          <li>Коммерческие помещения</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Подготовка и сопутствующие работы</h3>
+        <p>Подготовка основания, выравнивание, раскладка, подрезка и аккуратная финишная сдача результата.</p>
+        <ul class="service-list">
+          <li>Подготовка поверхности</li>
+          <li>Затирка и герметизация</li>
+          <li>Подрезка и сложные узлы</li>
+          <li>Работа с крупным форматом</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Сантехника</h3>
+        <p>Сантехнические работы как отдельная услуга или в связке с плиткой для комплексного результата.</p>
+        <ul class="service-list">
+          <li>Монтаж и замена сантехники</li>
+          <li>Подключение оборудования</li>
+          <li>Работы в санузлах</li>
+          <li>Интеграция в отделочные проекты</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="container gallery-card">
+    <h2 class="section-title">Примеры работ</h2>
+    <p class="section-text">
+      Сейчас в слайдере стоят заглушки. Просто замени пути к изображениям в массиве <strong>galleryData</strong> внизу файла на свои фотографии.
+    </p>
+
+    <div class="gallery-wrap">
+      <div class="gallery-track" id="galleryTrack"></div>
+
+      <div class="gallery-nav">
+        <div class="gallery-buttons">
+          <button class="gallery-btn" id="prevBtn" aria-label="Предыдущий слайд">←</button>
+          <button class="gallery-btn" id="nextBtn" aria-label="Следующий слайд">→</button>
+        </div>
+        <div class="gallery-dots" id="galleryDots"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <h2 class="section-title">Отзывы</h2>
+    <p class="section-text">
+      Сейчас здесь стоят примеры текста. Можешь заменить их на отзывы с Авито или от реальных клиентов.
+    </p>
+
+    <div class="reviews-grid">
+      <article class="review-card">
+        <div class="review-top">
+          <div class="review-name">Клиент 1</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <p>Работа выполнена аккуратно и в оговорённые сроки. Всё спокойно, без суеты и с нормальной коммуникацией.</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-top">
+          <div class="review-name">Клиент 2</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <p>Понравилось, что всё было по договору. Без лишних разговоров, по делу и с понятным результатом.</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-top">
+          <div class="review-name">Клиент 3</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <p>Хороший подход к работе, аккуратность на объекте и вменяемые условия. Результатом довольны.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container bottom-grid">
+    <article class="price-card">
+      <div class="price-tag">Стоимость</div>
+      <h3>Цены можно указать позже</h3>
+      <strong>от ХХХ ₽</strong>
+      <p>
+        Сейчас это заглушка. Когда определишься, просто замени сумму и при желании добавь 3–5 популярных позиций:
+        например, укладка плитки за м², затирка, сантехнические работы, монтаж и т.д.
+      </p>
+      <ul class="service-list">
+        <li>Укладка плитки — от ... ₽ / м²</li>
+        <li>Керамогранит — от ... ₽ / м²</li>
+        <li>Сантехнические работы — от ... ₽</li>
+      </ul>
+    </article>
+
+    <article class="form-card" id="form">
+      <h3>Оставить заявку</h3>
+      <p class="form-note">Форма сейчас демонстрационная. Ниже я объясню, как сделать, чтобы она реально отправляла заявки.</p>
+
+      <form onsubmit="handleFormSubmit(event)">
+        <div class="field">
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" placeholder="Как к вам обращаться" required />
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required />
+        </div>
+
+        <div class="field">
+          <label for="message">Комментарий</label>
+          <textarea id="message" name="message" placeholder="Кратко опишите задачу"></textarea>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Отправить заявку</button>
+      </form>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="contacts">
+  <div class="container contacts-grid">
+    <article class="contact-card">
+      <h2 class="section-title">Контакты</h2>
+      <p class="section-text">
+        Здесь просто подставь реальные данные. Для лендинга этого обычно более чем достаточно.
+      </p>
+
+      <ul class="contact-list">
+        <li>Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+        <li>WhatsApp: <a href="#">вставь ссылку</a></li>
+        <li>Telegram: <a href="#">вставь ссылку</a></li>
+        <li>Регион работы: Москва и Подмосковье</li>
+      </ul>
+
+      <div class="contact-box">
+        <a class="btn btn-primary" href="tel:+70000000000">Позвонить</a>
+        <a class="btn btn-secondary" href="#form">Оставить заявку</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+  </main>  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© Tukan, 2026. Плиточные работы и сантехника.</div>
+      <div>Сайт-визитка для презентации услуг.</div>
+    </div>
+  </footer>  <script>
+    const galleryData = [
+      {
+        image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80',
+        title: 'Санузел под ключ'
+      },
+      {
+        image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1400&q=80',
+        title: 'Кухонная зона и плиточный фартук'
+      },
+      {
+        image: 'https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80',
+        title: 'Укладка плитки в жилом интерьере'
+      },
+      {
+        image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80',
+        title: 'Отделка ванной комнаты'
+      }
+    ];
+
+    const track = document.getElementById('galleryTrack');
+    const dotsContainer = document.getElementById('galleryDots');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const nav = document.getElementById('mainNav');
+    const menuBtn = document.getElementById('menuBtn');
+
+    let currentSlide = 0;
+    let autoSlide;
+
+    function renderGallery() {
+      track.innerHTML = galleryData.map(item => `
+        <div class="gallery-slide">
+          <img src="${item.image}" alt="${item.title}">
+          <div class="gallery-caption">${item.title}</div>
+        </div>
+      `).join('');
+
+      dotsContainer.innerHTML = galleryData.map((_, index) => `
+        <button class="gallery-dot ${index === 0 ? 'active' : ''}" data-index="${index}" aria-label="Слайд ${index + 1}"></button>
+      `).join('');
+    }
+
+    function updateGallery() {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      track.style.transition = 'transform .45s ease';
+
+      document.querySelectorAll('.gallery-dot').forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentSlide);
+      });
+    }
+
+    function goToSlide(index) {
+      currentSlide = (index + galleryData.length) % galleryData.length;
+      updateGallery();
+      resetAutoSlide();
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentSlide - 1);
+    }
+
+    function startAutoSlide() {
+      autoSlide = setInterval(nextSlide, 4500);
+    }
+
+    function resetAutoSlide() {
+      clearInterval(autoSlide);
+      startAutoSlide();
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      alert('Сейчас форма работает как заглушка. Чтобы заявки реально отправлялись, подключим Formspree, Telegram Bot или почту.');
+    }
+
+    renderGallery();
+    updateGallery();
+    startAutoSlide();
+
+    nextBtn.addEventListener('click', nextSlide);
+    prevBtn.addEventListener('click', prevSlide);
+
+    dotsContainer.addEventListener('click', (e) => {
+      if (e.target.classList.contains('gallery-dot')) {
+        goToSlide(Number(e.target.dataset.index));
+      }
+    });
+
+    menuBtn.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => nav.classList.remove('open'));
+    });
+  </script></body>
+</html>
